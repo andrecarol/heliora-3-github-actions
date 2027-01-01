@@ -18,7 +18,7 @@
 -- une worksheet, remplace le marqueur par _DEV.
 
 
--- SET SUFFIXE = '_DEV';
+--SET SUFFIXE = '_DEV';
 SET SUFFIXE = '<% suffixe %>';
 USE ROLE HELIORA_CHARGEMENT;
 -- IDENTIFIER() transforme une chaîne en nom d'objet. Il n'accepte qu'un
