@@ -31,7 +31,7 @@ CREATE USER IF NOT EXISTS SVC_HELIORA_STAGE
   WORKLOAD_IDENTITY = (
     TYPE = OIDC
     ISSUER = 'https://token.actions.githubusercontent.com'
-    SUBJECT = 'repo:andrecarol@29734166/heliora-3-github-actions@1496357782:environment:HELIORA_STAGE'   -- A REMPLACER
+    SUBJECT = 'repo:andrecarol@29734166/heliora-3-github-actions@1519969309:environment:HELIORA_STAGE'   -- A REMPLACER
   );
 GRANT ROLE HELIORA_DCM_STAGE_OWNER TO USER SVC_HELIORA_STAGE;   -- DCM
 GRANT ROLE HELIORA_CHARGEMENT      TO USER SVC_HELIORA_STAGE;   -- données de démo
@@ -46,7 +46,7 @@ CREATE USER IF NOT EXISTS SVC_HELIORA_PROD
   WORKLOAD_IDENTITY = (
     TYPE = OIDC
     ISSUER = 'https://token.actions.githubusercontent.com'
-    SUBJECT = 'repo:andrecarol@29734166/heliora-3-github-actions@1496357782:environment:HELIORA_PROD'    -- A REMPLACER
+    SUBJECT = 'repo:andrecarol@29734166/heliora-3-github-actions@1519969309:environment:HELIORA_PROD'    -- A REMPLACER
   );
 GRANT ROLE HELIORA_DCM_PROD_OWNER  TO USER SVC_HELIORA_PROD;
 GRANT ROLE HELIORA_CHARGEMENT      TO USER SVC_HELIORA_PROD;
